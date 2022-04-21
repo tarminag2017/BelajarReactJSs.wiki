@@ -1,1 +1,1 @@
-Welcome to the BelajarReactJSs wiki!
+`Welcome to the Belajar ReactJS wiki!`
